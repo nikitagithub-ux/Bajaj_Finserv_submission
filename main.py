@@ -8,10 +8,10 @@ import re
 
 app = FastAPI(title="Bajaj_Finserv_Submission")
 
-FULL_NAME = os.getenv("FULL_NAME", "john doe")
-DOB_DDMMYYYY = os.getenv("DOB_DDMMYYYY", "17091999")
-EMAIL = os.getenv("EMAIL", "john@xyz.com")
-ROLL = os.getenv("ROLL_NUMBER", "ABCD123")
+FULL_NAME = os.getenv("FULL_NAME", "nikita simlote")
+DOB_DDMMYYYY = os.getenv("DOB_DDMMYYYY", "21122003")
+EMAIL = os.getenv("EMAIL", "nikitasimlote2003@gmail.com")
+ROLL = os.getenv("ROLL_NUMBER", "22BBS0069")
 
 class BFHLRequest(BaseModel):
     data: List[str]
